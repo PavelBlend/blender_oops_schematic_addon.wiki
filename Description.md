@@ -8,7 +8,7 @@ This addon introduces a new node system that schematically shows the current *.B
 
 To build the node tree you need to open Node Editor and switch node tree type to "OOPS Schematic" then press "Show/Hide OOPS Schematic" button.
 
-**Features **
+**Features**
 
 Nodes can be selected - use `RMB` to select a single node or `RMB` + `Shift` for multiple selection. Press `A` key to select or diselect all the nodes. Press `B` key to use box selection. Box selection mode can be canceled via `RMB` or `Esc` key. Selected nodes can be moved via "G" key - use `LMB` to accept changes and `RMB` to cancel them.
 
